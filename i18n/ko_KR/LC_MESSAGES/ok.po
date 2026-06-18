@@ -1,0 +1,1001 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: you@example.com\n"
+"Last-Translator: you@example.com\n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "<b style=\"color: #0078d7;\">角色</b> 和 <b style=\"color: #0078d7;\">{combo}</b> 支持输入并创建，也支持选择已有项。"
+msgstr "<b style=\"color: #0078d7;\">캐릭터</b> 및 <b style=\"color: #0078d7;\">{combo}</b>는 직접 입력하여 생성하거나 기존 항목을 선택할 수 있습니다."
+
+msgid "Arc Key"
+msgstr "아크 키"
+
+msgid "Check Monthly Card"
+msgstr "월정액 카드 확인"
+
+msgid "Check for monthly card to avoid interruption of tasks"
+msgstr "작업 중단을 피하기 위해 월정액 카드를 확인합니다"
+
+msgid "F10"
+msgstr "F10"
+
+msgid "F11"
+msgstr "F11"
+
+msgid "F12"
+msgstr "F12"
+
+msgid "F9"
+msgstr "F9"
+
+msgid "Game Hotkey Config"
+msgstr "게임 단축키 설정"
+
+msgid "In Game Hotkey for Skills"
+msgstr "스킬용 게임 내 단축키"
+
+msgid "Monthly Card Config"
+msgstr "월정액 카드 설정"
+
+msgid "Monthly Card Time"
+msgstr "월정액 카드 시간"
+
+msgid "Skill Key"
+msgstr "스킬 키"
+
+msgid "Turn on to avoid interruption by monthly card when executing tasks"
+msgstr "작업 실행 시 월정액 카드로 인한 중단을 피하기 위해 켭니다"
+
+msgid "Ultimate Key"
+msgstr "궁극기 키"
+
+msgid "Your computer's local time when the monthly card will popup, hour in (1-24)"
+msgstr "월정액 카드가 팝업될 컴퓨터의 로컬 시간(1-24시)"
+
+msgid "[内置代码]"
+msgstr "[내장 코드]"
+
+msgid "{combo}: {} 删除成功"
+msgstr "{combo}: {} 삭제 성공"
+
+msgid "{combo}: {} 绑定成功"
+msgstr "{combo}: {} 바인딩 성공"
+
+msgid "{combo}语法错误"
+msgstr "{combo} 구문 오류"
+
+msgid "{fixed_team}已保存"
+msgstr "{fixed_team} 저장됨"
+
+msgid "{fixed_team}已停用"
+msgstr "{fixed_team} 비활성화됨"
+
+msgid "{fixed_team}已清空"
+msgstr "{fixed_team} 초기화됨"
+
+msgid "{} 号位"
+msgstr "{} 번 슬롯"
+
+msgid "任务跳过对话"
+msgstr "대화 건너뛰기 작업"
+
+msgid ""
+"供非中/英语用户自定义传送文字, 逗号分隔\n"
+"例: Teleport, 传送"
+msgstr ""
+"비중국어/영어 사용자를 위한 사용자 지정 텔포 텍스트, 쉼표로 구분\n"
+"예: Teleport, 传送"
+
+msgid "保存成功"
+msgstr "저장 성공"
+
+msgid "停用"
+msgstr "비활성화"
+
+msgid "先扫描或手动填写"
+msgstr "먼저 스캔하거나 수동으로 입력하세요"
+
+msgid "出招表"
+msgstr "콤보 목록"
+
+msgid "初次使用请先至 [{team_mgmt}] 进行设置"
+msgstr "처음 사용 시 [{team_mgmt}]에서 먼저 설정해 주세요"
+
+msgid "删除"
+msgstr "삭제"
+
+msgid "删除成功"
+msgstr "삭제 성공"
+
+msgid "删除角色"
+msgstr "캐릭터 삭제"
+
+msgid "刷新列表"
+msgstr "목록 새로고침"
+
+msgid "匹配成功: {}"
+msgstr "매칭 성공: {}"
+
+msgid "置信度: {:.2f}"
+msgstr "신뢰도: {:.2f}"
+
+msgid "特征已加入"
+msgstr "특징이 추가됨"
+
+msgid "加入特征"
+msgstr "특징 추가"
+
+msgid "匹配文字"
+msgstr "텍스트 매칭"
+
+msgid "受《异环》UI的特殊性影响, 部分场景下存在识别稳定性波动"
+msgstr "《Neverness-to-Everness》 UI의 특수성으로 인해 일부 장면에서 인식 안정성이 변동될 수 있습니다"
+
+msgid "可用指令"
+msgstr "사용 가능한 명령"
+
+msgid "启用"
+msgstr "활성화"
+
+msgid "固定队伍"
+msgstr "고정 팀"
+
+msgid "地图中自动点击传送"
+msgstr "지도에서 자동 순간이동 클릭"
+
+msgid "填入扫描"
+msgstr "스캔 결과 입력"
+
+msgid "关联 <b style=\"color: #0078d7;\">角色特征</b> 后将自动判断当前角色。<br>如果不想管理 <b style=\"color: #0078d7;\">角色特征</b>，可以直接启用 <b style=\"color: #0078d7;\">{fixed_team}</b> 功能。"
+msgstr "<b style=\"color: #0078d7;\">캐릭터 특징</b>을 연결하면 현재 캐릭터를 자동으로 판별합니다.<br><b style=\"color: #0078d7;\">캐릭터 특징</b>을 관리하고 싶지 않다면 <b style=\"color: #0078d7;\">{fixed_team}</b> 기능을 직접 활성화할 수 있습니다."
+
+msgid "完成每日活跃度"
+msgstr "일일 활성도 완료"
+
+msgid "导入失败"
+msgstr "가져오기 실패"
+
+msgid "导入成功"
+msgstr "가져오기 성공"
+
+msgid "导入数据"
+msgstr "데이터 가져오기"
+
+msgid "导出数据"
+msgstr "데이터 내보내기"
+
+msgid "已保存 {}/4"
+msgstr "저장됨 {}/4"
+
+msgid "已启用 {}/4"
+msgstr "활성화됨 {}/4"
+
+msgid "已启用{fixed_team}"
+msgstr "{fixed_team} 활성화됨"
+
+msgid "已填入 {}"
+msgstr "{} 입력됨"
+
+msgid "已填入扫描结果"
+msgstr "스캔 결과 입력됨"
+
+msgid "已导入 {} 个文件"
+msgstr "{}개 파일 가져옴"
+
+msgid "已恢复自动识别"
+msgstr "자동 인식 복구됨"
+
+msgid "已成功删除角色: {} 以及关联的特征图"
+msgstr "캐릭터: {} 및 관련 특징 맵을 성공적으로 삭제했습니다"
+
+msgid "已清空槽位"
+msgstr "슬롯 초기화됨"
+
+msgid "已解除 {} 的{combo}绑定"
+msgstr "{}의 {combo} 바인딩 해제됨"
+
+msgid "应用更改"
+msgstr "변경 사항 적용"
+
+msgid ""
+"当前未绑定任何{combo}。\n"
+"遇到此角色将默认使用基础通用脚本(BaseChar)。"
+msgstr ""
+"현재 연결된 {combo}가 없습니다.\n"
+"이 캐릭터는 기본 공용 스크립트(BaseChar)를 사용합니다."
+
+msgid "循环次数"
+msgstr "반복 횟수"
+
+msgid "快速传送"
+msgstr "빠른 이동"
+
+msgid "扫描中..."
+msgstr "스캔 중..."
+
+msgid "扫描队伍"
+msgstr "팀 스캔"
+
+msgid "控条模式"
+msgstr "게이지 제어 모드"
+
+msgid "搜索角色"
+msgstr "캐릭터 검색"
+
+msgid "无画面"
+msgstr "화면 없음"
+
+msgid "日常任务"
+msgstr "일일 임무"
+
+msgid "暂不可用"
+msgstr "일시적으로 사용 불가"
+
+msgid "更新"
+msgstr "업데이트"
+
+msgid "未启用"
+msgstr "비활성"
+
+msgid "未能识别该特征"
+msgstr "특징을 인식하지 못했습니다"
+
+msgid "未获取到特征"
+msgstr "특징을 가져오지 못했습니다"
+
+msgid "关联特征"
+msgstr "특징 연결"
+
+msgid ""
+"此为内建 Python 脚本，不可在此修改。\n"
+"请在对应的源文件中直接修改代码。"
+msgstr ""
+"이것은 내장된 Python 스크립트이므로 여기서 수정할 수 없습니다.\n"
+"해당 소스 파일에서 코드를 직접 수정하십시오."
+
+msgid "没有可用扫描结果"
+msgstr "사용 가능한 스캔 결과 없음"
+
+msgid "没有找到匹配的指令。"
+msgstr "일치하는 명령을 찾을 수 없습니다."
+
+msgid "清空"
+msgstr "초기화"
+
+msgid "点击上方按钮扫描..."
+msgstr "위의 버튼을 클릭하여 스캔하세요..."
+
+msgid "点击时将短暂控制物理鼠标"
+msgstr "클릭 시 실제 마우스를 잠시 제어합니다"
+
+msgid "点按"
+msgstr "탭"
+
+msgid "点按时长倍率"
+msgstr "탭 시간 배율"
+
+msgid "点按模式专用。用于微调每次按键的持续时间"
+msgstr "탭 모드 전용. 각 키 입력의 지속 시간을 미세 조정하는 데 사용됩니다"
+
+msgid "编辑名称"
+msgstr "이름 편집"
+
+msgid "自动完成一轮或多轮钓鱼"
+msgstr "낚시 한 라운드 또는 여러 라운드를 자동으로 완료합니다"
+
+msgid "自动战斗"
+msgstr "자동 전투"
+
+msgid "自动消息"
+msgstr "자동 메시"
+
+msgid "自动目标"
+msgstr "자동 대상"
+
+msgid "自动钓鱼"
+msgstr "자동 낚시"
+
+msgid "角色中心"
+msgstr "캐릭 센터"
+
+msgid "角色名称无效或已存在"
+msgstr "캐릭터 이름이 유효하지 않거나 이미 존재합니다"
+
+msgid "角色已重命名为: {}"
+msgstr "캐릭터 이름이 {}로 변경되었습니다"
+
+msgid "角色管理"
+msgstr "캐릭 관리"
+
+msgid "解除绑定"
+msgstr "바인딩 해제"
+
+msgid "请在左侧选择一个角色以管理特征和{combo}"
+msgstr "왼쪽에서 캐릭터를 선택하여 특징과 {combo}를 관리하세요"
+
+msgid "跳过剧情"
+msgstr "스토리 건너뛰기"
+
+msgid "运行一次测试"
+msgstr "테스트 1회 실행"
+
+msgid "选择或输入{combo}名"
+msgstr "{combo} 이름 선택 또는 입력"
+
+msgid "重命名失败"
+msgstr "이름 변경 실패"
+
+msgid "长按"
+msgstr "길게 누르기"
+
+msgid ""
+"长按：平滑流畅, 易过冲\n"
+"点按: 安全较慢, 防过冲"
+msgstr ""
+"길게 누르기: 부드럽고 매끄러움, 오버슈트 가능성 있음\n"
+"탭: 안전하지만 느림, 오버슈트 방지"
+
+msgid "队伍不存在"
+msgstr "팀이 존재하지 않습니다"
+
+msgid "队伍人数少于2人"
+msgstr "팀 인원이 2명 미만입니다"
+
+msgid "队伍管理"
+msgstr "팀 관리"
+
+msgid "领取活跃度奖励"
+msgstr "활성도 보상 수령"
+
+msgid "领取环期任务奖励"
+msgstr "정기 임무 보상 수령"
+
+msgid "领取邮件"
+msgstr "우편 수령"
+
+msgid "使用ESC"
+msgstr "ESC 사용"
+
+msgid "关闭时仅在中键选中敌人且画面识别到 'Lv' 文字时开启战斗"
+msgstr "비활성화 시 중간 클릭으로 적을 선택하고 화면에서 'Lv' 텍스트가 인식될 때만 전투를 시작합니다"
+
+msgid ""
+"开启后优先通过 ESC 键关闭成功界面，避免后台抢占鼠标。\n"
+"若游戏运行不流畅，可能因按键响应延迟导致误退出钓鱼场景"
+msgstr ""
+"활성화 시 ESC 키를 우선 사용하여 성공 화면을 닫고 백그라운드 마우스 점유를 방지합니다.\n"
+"게임 실행이 원활하지 않을 경우 키 응답 지연으로 인해 낚시 장면에서 실수로 나갈 수 있습니다"
+
+msgid "Counter Attack Threshold"
+msgstr "반격 임계값"
+
+msgid "Counter attack sound recognition threshold (0.0-1.0, lower is more sensitive)"
+msgstr "반격 사운드 인식 임계값 (0.0-1.0, 낮을수록 더 민감함)"
+
+msgid "Dodge Threshold"
+msgstr "회피 임계값"
+
+msgid "Dodge sound recognition threshold (0.0-1.0, lower is more sensitive)"
+msgstr "회피 사운드 인식 임계값 (0.0-1.0, 낮을수록 더 민감함)"
+
+msgid "Enable Sound Trigger"
+msgstr "사운드 트리거 활성화"
+
+msgid "Enable sound recognition for automatic dodge and counter attacks"
+msgstr "자동 회피 및 반격을 위한 사운드 인식 활성화"
+
+msgid "Sound Trigger Config"
+msgstr "사운드 트리거 설정"
+
+msgid "Sound-based dodge and counter trigger settings"
+msgstr "사운드 기반 회피 및 반격 트리거 설정"
+
+msgid "Dodge All Attacks"
+msgstr "모든 공격 회피"
+
+msgid "Dodge all attacks without performing counter attacks"
+msgstr "반격을 수행하지 않고 모든 공격을 회피합니다"
+
+msgid "不支持从OK启动游戏"
+msgstr "OK에서 게임을 시작하는 것은 지원되지 않습니다"
+
+msgid "任务完成后自动切换至下一个项目"
+msgstr "작업 완료 후 자동으로 다음 항목으로 전환"
+
+msgid "任务类型"
+msgstr "작업 유형"
+
+msgid "具体奖励目标"
+msgstr "구체적인 보상 목표"
+
+msgid "异能升级材料"
+msgstr "이능 업그레이드"
+
+msgid "异能材料序号"
+msgstr "이능 업그레이드 번호"
+
+msgid "异象界域"
+msgstr "아노말리 존"
+
+msgid "弧盘材料序号"
+msgstr "아크 어센션 번호"
+
+msgid "弧盘突破材料"
+msgstr "아크 어센션"
+
+msgid "弧盘经验"
+msgstr "아크 디스크 경험치"
+
+msgid "甲硬币"
+msgstr "비틀 코인"
+
+msgid "空幕"
+msgstr "콘솔"
+
+msgid "空幕序号"
+msgstr "콘솔 번호"
+
+msgid "经验与甲硬币"
+msgstr "EXP 및 비틀 코인"
+
+msgid "自动循环项目"
+msgstr "자동 순환 항목"
+
+msgid "自动进行异象界域任务"
+msgstr "자동으로 아노말리 존 작업 수행"
+
+msgid "角色经验"
+msgstr "캐릭터 경험치"
+
+msgid "选择经验与甲硬币任务的具体奖励目标"
+msgstr "EXP 및 비틀 코인 작업의 구체적인 보상 목표 선택"
+
+msgid "选择要进行的任务类型"
+msgstr "수행할 작업 유형 선택"
+
+msgid "选择列表中的第几个项目 ({}-{})"
+msgstr "목록의 몇 번째 항목을 선택할지 ({}-{})"
+
+msgid "使用滚轮加速拾取"
+msgstr "마우스 휠로 획득 가속"
+
+msgid "切换角色快速奔跑"
+msgstr "캐릭터 전환으로 빠른 달리기"
+
+msgid "切换角色数量"
+msgstr "전환 캐릭터 수"
+
+msgid "快速奔跑角色数量"
+msgstr "빠른 달리기 캐릭터 수"
+
+msgid "按住Shift生效"
+msgstr "Shift 키를 누르면 활성화"
+
+msgid "粉爪大劫案"
+msgstr "핑크 포 하이스트"
+
+msgid "粉爪大劫案便利性功能"
+msgstr "핑크 포 하이스트 편의 기능"
+
+msgid "触发按键"
+msgstr "트리거 키"
+
+msgid "触发连点将同步生效"
+msgstr "연타 트리거를 동기화하여 적용"
+
+msgid "触发连点的按键 (按住生效)"
+msgstr "연타 트리거 키 (누르고 있으면 활성)"
+
+msgid "自动补饵卖鱼"
+msgstr "자동 미끼 보충 및 물고기 판매"
+
+msgid "抛竿失败时，补充默认鱼饵并出售鱼获后重试"
+msgstr "낚시대 던지기 실패 시 기본 미끼를 보충하고 어획물을 판매한 뒤 재시도합니다"
+
+msgid "4列对应的键盘按键"
+msgstr "4열 대응 키보드 키"
+
+msgid "单曲超时时间(秒)"
+msgstr "곡당 제한 시간(초)"
+
+msgid "异环鼓组音游自动打击与重试"
+msgstr "NTE 리듬 게임 자동 연주 및 재시도"
+
+msgid "打歌次数, 0=无限循环"
+msgstr "연주 횟수, 0=무한"
+
+msgid "自动音游"
+msgstr "자동 리듬 게임"
+
+msgid "调试日志"
+msgstr "디버그 로그"
+
+msgid "超时秒数"
+msgstr "제한 시간(초)"
+
+msgid "输出调试日志"
+msgstr "디버그 로그 출력"
+
+msgid "键位"
+msgstr "키 설정"
+
+msgid "Start Game"
+msgstr "게임 시작"
+
+msgid "Launcher Path"
+msgstr "런처 경로"
+
+msgid "目标消耗体力"
+msgstr "목표 스태미나 소모량"
+
+msgid "声音闪避反击"
+msgstr "소리 회피 반격"
+
+msgid "未处于自动战斗时, 响应声音闪避或反击"
+msgstr "자동 전투 중이 아닐 때 소리 회피 또는 반격에 반응"
+
+msgid ""
+"All letter/number keys, including every hotkey above, are replaced by US QWERTY\n"
+"physical positions, not your current layout's printed keys."
+msgstr ""
+"위의 모든 단축키를 포함한 모든 문자/숫자 키는 현재 배열에 인쇄된 키가 아니라\n"
+"미국 QWERTY 물리 위치로 대체됩니다."
+
+msgid "Use QWERTY Physical Keys"
+msgstr "QWERTY 물리 키 사용"
+
+msgid "店长特供"
+msgstr "오너 셀렉션"
+
+msgid "抢钱流"
+msgstr "강도 빌드"
+
+msgid "游戏启动后自动登录游戏"
+msgstr "게임 실행 후 자동 로그인"
+
+msgid "自动循环进出关卡（需配合游戏内挂机流派使用）"
+msgstr "스테이지 입퇴장을 자동 반복 (게임 내 방치 빌드와 함께 사용 필요)"
+
+msgid "自动登录游戏"
+msgstr "자동 로그인"
+
+msgid "领取/补货一咖舍"
+msgstr "카페 수령/보충"
+
+msgid "一咖舍任务"
+msgstr "카페 작업"
+
+msgid "选择日常任务中的一咖舍处理方式"
+msgstr "일일 작업에서 카페 처리 방식을 선택"
+
+msgid "不执行"
+msgstr "실행하지 않음"
+
+msgid "输入或选择关联的角色名称"
+msgstr "연결된 캐릭터 이름 입력 또는 선택"
+
+msgid "输入或选择绑定的{combo} (可选)"
+msgstr "연결된 {combo} 입력 또는 선택(선택)"
+
+msgid ""
+"功能说明：本功能仅负责『自动退出关卡』与『重新开启关卡』的点击循环，不包含任何局内的制作食物或招待客人操作。\n"
+"\n"
+"使用方法：\n"
+"1. 确保您已配置好游戏内的挂机流派。\n"
+"2. 站在咖啡店可进行 F 交互的位置。\n"
+"3. 首次启动需录制目标, 点击[开始]后请跟随指示操作。"
+msgstr ""
+"기능 설명: 이 기능은 \"스테이지 자동 나가기\"와 \"스테이지 다시 시작\" 클릭 루프만 담당합니다. 스테이지 안에서 음식을 만들거나 손님을 응대하는 동작은 포함하지 않습니다.\n"
+"\n"
+"사용 방법:\n"
+"1. 게임 내 방치 빌드를 설정했는지 확인하세요.\n"
+"2. 카페에서 F 상호작용이 가능한 위치에 서세요.\n"
+"3. 처음 실행할 때는 대상을 기록해야 합니다. [시작]을 클릭한 뒤 안내에 따라 조작하세요."
+
+msgid "循环次数(0为无限次)"
+msgstr "반복 횟수(0은 무제한)"
+
+msgid "清空已记录的操作"
+msgstr "기록된 작업 지우기"
+
+msgid "自动执行黑暗赛车,请在大世界开始执行"
+msgstr "다크 레이스를 자동으로 실행합니다. 오픈 월드에서 시작하세요"
+
+msgid "重置记录"
+msgstr "기록 초기화"
+
+msgid "黑暗赛车"
+msgstr "다크 레이스"
+
+msgid "Record has been reset"
+msgstr "기록이 초기화되었습니다"
+
+msgid "Updated successfully"
+msgstr "성공적으로 업데이트되었습니다"
+
+msgid "都市闲趣"
+msgstr "취미"
+
+msgid "日常/周常"
+msgstr "일일/주간"
+
+msgid "※ 列表可直接输入并创建"
+msgstr "※ 목록에 직접 입력하여 생성할 수 있습니다"
+
+msgid "输入或选择角色"
+msgstr "캐릭터를 입력하거나 선택"
+
+msgid "自动战斗任务不可用"
+msgstr "자동 전투 작업을 사용할 수 없습니다"
+
+msgid ""
+"※ 关联角色特征后，软件将能自动识别角色并使用绑定的出招表；未关联时，将使用通用脚本。\n"
+"游戏内换人/换队自动适配，无需手动调整"
+msgstr ""
+"※ 캐릭터 특징을 연결하면 소프트웨어가 캐릭터를 자동으로 인식하고 연결된 콤보표를 사용합니다. 연결하지 않은 경우 범용 스크립트를 사용합니다.\n"
+"게임 내 캐릭터/팀 전환은 자동으로 적용되므로 수동 조정이 필요 없습니다"
+
+msgid ""
+"※ {fixed_team}会优先使用已填写槽位；未填写的槽位仍会自动识别。\n"
+"如果游戏内切换队伍，已填写槽位需要在软件里手动修改。"
+msgstr ""
+"※ {fixed_team}은 입력된 슬롯을 우선 사용하며, 비어 있는 슬롯은 계속 자동 인식을 사용합니다.\n"
+"게임 내에서 팀을 변경한 경우 입력된 슬롯은 소프트웨어에서 수동으로 수정해야 합니다."
+
+msgid "<span style=\"color: #2ecc71;\">● 自动识别：已启用</span>"
+msgstr "<span style=\"color: #2ecc71;\">● 자동 인식: 활성화됨</span>"
+
+msgid "<span style=\"color: #95a5a6;\">○ 自动识别：仅空槽启用</span>"
+msgstr "<span style=\"color: #95a5a6;\">○ 자동 인식: 빈 슬롯만 활성화</span>"
+
+msgid "<span style=\"color: #2ecc71;\">● {fixed_team}：已启用 ({count}/4)</span>"
+msgstr "<span style=\"color: #2ecc71;\">● {fixed_team}: 활성화됨 ({count}/4)</span>"
+
+msgid "<span style=\"color: #95a5a6;\">○ {fixed_team}：已停用</span>"
+msgstr "<span style=\"color: #95a5a6;\">○ {fixed_team}: 비활성화됨</span>"
+
+msgid "启动失败"
+msgstr "시작하지 못했습니다"
+
+msgid "21键自然音布局 (已禁用)"
+msgstr "21키 온음계 레이아웃 (비활성화됨)"
+
+msgid "36键半音布局 (12x3)"
+msgstr "36키 반음계 레이아웃 (12x3)"
+
+msgid "中音"
+msgstr "중음"
+
+msgid "低音"
+msgstr "저음"
+
+msgid "全部歌曲"
+msgstr "모든 노래"
+
+msgid "单曲循环"
+msgstr "한 곡 반복"
+
+msgid "可以弹奏"
+msgstr "연주 가능"
+
+msgid "右下按键中心: "
+msgstr "우측 하단 버튼 중심:"
+
+msgid "定时关闭"
+msgstr "예약 종료"
+
+msgid "导入 MIDI"
+msgstr "MIDI 가져오기"
+
+msgid "尚未载入音轨"
+msgstr "트랙이 로드되지 않음"
+
+msgid "左上按键中心: "
+msgstr "좌측 상단 버튼 중심:"
+
+msgid "已收藏"
+msgstr "즐겨찾기"
+
+msgid "当前游戏钢琴使用 36 键半音布局"
+msgstr "현재 게임 피아노는 36키 반음계 레이아웃을 사용합니다"
+
+msgid "打印键位映射"
+msgstr "키 매핑 출력"
+
+msgid "打开 mid_lib"
+msgstr "mid_lib 열기"
+
+msgid "按键坐标配置"
+msgstr "키 좌표 설정"
+
+msgid "搜索歌曲"
+msgstr "노래 검색"
+
+msgid "播放"
+msgstr "재생"
+
+msgid "播放模式"
+msgstr "재생 모드"
+
+msgid "播放设置"
+msgstr "재생 설정"
+
+msgid "播放速度"
+msgstr "재생 속도"
+
+msgid "收藏歌曲"
+msgstr "즐겨찾기에 추가"
+
+msgid "无法弹奏"
+msgstr "연주 불가"
+
+msgid "智能音域压缩"
+msgstr "스마트 음역 압축"
+
+msgid "未选择歌曲"
+msgstr "노래가 선택되지 않음"
+
+msgid "每个测试音间隔约 1 秒，请用调音器确认实际发音。"
+msgstr "각 테스트 음 간격은 약 1초입니다. 튜너를 사용하여 실제 음을 확인하세요."
+
+msgid "测试中音行"
+msgstr "중음 열 테스트"
+
+msgid "测试全部键"
+msgstr "모든 키 테스트"
+
+msgid "自动弹琴"
+msgstr "자동 피아노"
+
+msgid "自动战斗任务不可用"
+msgstr "자동 전투 임무 사용 불가"
+
+msgid "自动音高"
+msgstr "자동 피치"
+
+msgid "试听选中音轨"
+msgstr "선택한 트랙 미리 듣기"
+
+msgid "调试校准"
+msgstr "디버그 캘리브레이션"
+
+msgid "选中歌曲后可选择参与分析与播放的 MIDI 音轨。"
+msgstr "노래를 선택한 후 분석 및 재생에 참여할 MIDI 트랙을 선택할 수 있습니다."
+
+msgid "选择 MIDI 档案"
+msgstr "MIDI 파일 선택"
+
+msgid "随机播放"
+msgstr "셔플"
+
+msgid "音轨选择"
+msgstr "트랙 선택"
+
+msgid "音高与音域分析"
+msgstr "피치 및 음역 분석"
+
+msgid "音高调整 (半音):"
+msgstr "피치 조절 (반음):"
+
+msgid "顺序播放"
+msgstr "순차 재생"
+
+msgid "高音"
+msgstr "고음"
+
+msgid "MIDI 分析失败"
+msgstr "MIDI 분석 실패"
+
+msgid "MIDI 播放失败"
+msgstr "MIDI 재생 실패"
+
+msgid "键盘布局"
+msgstr "키보드 레이아웃"
+
+msgid "de_DE"
+msgstr "Deutsch"
+
+msgid "en_US"
+msgstr "English"
+
+msgid "es_ES"
+msgstr "Español"
+
+msgid "fr_FR"
+msgstr "Français"
+
+msgid "ja_JP"
+msgstr "日本語"
+
+msgid "ru_RU"
+msgstr "Русский"
+
+msgid "zh_CN"
+msgstr "简体中文"
+
+msgid "zh_TW"
+msgstr "繁體中文"
+
+msgid "文案生成模型调用地址, 需兼容OpenAI接口请求格式"
+msgstr "텍스트 생성 모델 API 주소 (OpenAI 호환 형식)"
+
+msgid "关闭后将降级使用本地词库抽取发帖回复文案"
+msgstr "비활성화 시 로컬 사전에서 문구를 추출합니다"
+
+msgid "发帖内容生成提示词"
+msgstr "게시글 내용 생성 프롬프트"
+
+msgid "发帖内容生成提示词, 请先调试好提示词再使用"
+msgstr "게시글 내용 생성 프롬프트 (사용 전 테스트 권장)"
+
+msgid "发帖标题生成提示词"
+msgstr "게시글 제목 생성 프롬프트"
+
+msgid "发帖标题生成提示词, 请先调试好提示词再使用"
+msgstr "게시글 제목 생성 프롬프트 (사용 전 테스트 권장)"
+
+msgid "呗果智能体"
+msgstr "베이글(Bagel) AI 에이전트"
+
+msgid "回复生成提示词"
+msgstr "댓글 생성 프롬프트"
+
+msgid "回复生成提示词, 请先调试好提示词再使用"
+msgstr "댓글 생성 프롬프트 (사용 전 테스트 권장)"
+
+msgid "开启助手模式后, 将只会辅助生成文案"
+msgstr "어시스턴트 모드 활성화 시 문구 생성 보조만 수행합니다"
+
+msgid "所调用模型名称"
+msgstr "사용할 모델명"
+
+msgid "文案助手模式"
+msgstr "라이팅 어시스턴트 모드"
+
+msgid "智能体模式选项"
+msgstr "AI 에이전트 설정"
+
+msgid "自动回帖会同时点赞"
+msgstr "자동 댓글 및 좋아요"
+
+msgid "未设置请留空, 请勿泄露API_Key!"
+msgstr "미설정 시 공란으로 두세요. API Key 유출에 주의하세요!"
+
+msgid "需要支持视觉输入的视觉语言模型"
+msgstr "시각적 입력(이미지 인식)이 가능한 VLM 모델이 필요합니다"
+
+msgid "模型调用API_Key"
+msgstr "모델 API Key"
+
+msgid "模型调用地址"
+msgstr "모델 API 주소"
+
+msgid "次数"
+msgstr "횟수"
+
+msgid "游戏语言"
+msgstr "게임 언어"
+
+msgid "请选择游戏所设置的语言"
+msgstr "게임 내 설정된 언어를 선택하세요"
+
+msgid "留言"
+msgstr "댓글"
+
+msgid "自动发帖"
+msgstr "자동 게시물 작성"
+
+msgid "自动呗果"
+msgstr "베이글(Bagel) 자동 실행"
+
+msgid "自动回帖"
+msgstr "자동 댓글"
+
+msgid "自动按赞"
+msgstr "자동 좋아요"
+
+msgid "请详阅使用说明"
+msgstr "사용 설명서를 확인하세요"
+
+msgid "调用模型"
+msgstr "모델 사용"
+
+msgid "过滤水贴"
+msgstr "스팸 필터링"
+
+msgid "1"
+msgstr ""
+
+msgid "2"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid "使用任何路径前请先阅读使用说明"
+msgstr "경로를 사용하기 전에 사용 설명서를 읽어주세요"
+
+msgid "循环次数, 设置为0则一直运行"
+msgstr "루프 횟수 (0으로 설정 시 무한 실행)"
+
+msgid "战斗角色"
+msgstr "전투 캐릭터 (Combat Team)"
+
+msgid "自动粉爪大劫案"
+msgstr "자동 핑크 발톱 강도 사건"
+
+msgid "跑图角色"
+msgstr "탐사 캐릭터 (Exploration)"
+
+msgid "路径"
+msgstr "경로 (Route)"
+
+msgid "路径1(路线参考自B站UP: 早柚大魔王丶)"
+msgstr "경로 1 (Route 1) (B리리 UP: 早柚大魔王丶 경로 참고)"
+
+msgid "路径2(在路径1基础上优化了大厅到办公层的路线)"
+msgstr "경로 2 (Route 2) (경로 1 기준 로비에서 사무실까지 경로 최적화)"
+
+msgid "选0~1个"
+msgstr "0~1개 선택"
+
+msgid "选1~2个"
+msgstr "1~2개 선택"
+
+msgid "选1个"
+msgstr "1개 선택"
+
+msgid "避战方法"
+msgstr "회피 방법 (Stealth Method)"
+
+msgid "避战角色"
+msgstr "회피 캐릭터 (Stealth Character)"
+
+msgid "长按shift"
+msgstr "Shift 길게 누르기 (Hold Shift)"
+
+msgid "长按攻击"
+msgstr "공격 길게 누르기 (Hold Attack)"
+
+msgid ""
+"记录点击目标关卡的操作，分为两个步骤：\n"
+"1. 点击滚动条至[目标活动]可见 (若不需要则点击[目标活动])\n"
+"2. 点击[目标活动]\n"
+"\n"
+"※ 请勿点击[开始比赛]"
+msgstr ""
+"대상 스테이지를 클릭하는 작업을 두 단계로 기록합니다:\n"
+"1. 스크롤바를 클릭해 [목표 이벤트]가 보일 때까지 이동합니다(필요 없으면 [목표 이벤트]를 클릭)\n"
+"2. [목표 이벤트]를 클릭합니다\n"
+"\n"
+"※ [경기 시작]을 클릭하지 마세요"
+
+msgid ""
+"记录点击目标关卡的操作，分为两个步骤：\n"
+"1. 使用滚轮滚动至[目标关卡]可见 (若不需要则点击[目标关卡])\n"
+"2. 点击目标关卡\n"
+"\n"
+"※ 请勿点击[开始营业]"
+msgstr ""
+"대상 스테이지를 클릭하는 작업을 두 단계로 기록합니다:\n"
+"1. 마우스 휠로 [목표 스테이지]가 보일 때까지 스크롤합니다(필요 없으면 [목표 스테이지]를 클릭)\n"
+"2. 목표 스테이지를 클릭합니다\n"
+"\n"
+"※ [영업 시작]을 클릭하지 마세요"
+
+msgid ""
+"No recorded operations were found. Please wait for the recording prompt, then follow the instructions carefully to record your actions.\n"
+"DO NOT manually switch windows!\n"
+"Wait patiently for the software to bring the game window to the foreground."
+msgstr ""
+"기록된 작업을 찾을 수 없습니다. 기록 안내가 표시될 때까지 기다린 뒤, 지시에 따라 신중하게 동작을 기록하세요.\n"
+"창을 수동으로 전환하지 마세요!\n"
+"소프트웨어가 게임 창을 포그라운드로 가져올 때까지 차분히 기다려 주십시오."
